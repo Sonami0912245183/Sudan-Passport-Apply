@@ -1,0 +1,7 @@
+{
+  "name": "Sudan Passport Digital",
+  "description": "Official mobile portal for Sudanese passport issuance and renewal with AI biometric verification.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
